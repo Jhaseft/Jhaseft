@@ -54,7 +54,7 @@ Estudiante de Ingeniería de Sistemas en la Universidad Mayor de San Simón, y d
 |---|---|---|---|
 | **Transfer Cash** | Plataforma de transferencias con +340 usuarios activos, app web y móvil | Laravel · Inertia · React · React Native | [transfercash.click](https://transfercash.click) |
 | **Sistema KYC con IA** | Verificación de identidad con Python e inteligencia artificial, en producción | Python · IA · Docker | — |
-| **Ecosistema Oktava** | Control de asistencia + plataforma de pedidos con delivery para restaurante | Laravel | [pedido.oktava8.com](https://pedido.oktava8.com) |
+| **Ecosistema Oktava** | Control de asistencia + plataforma de pedidos con delivery para restaurante | Laravel,Nest,Next | [pedido.oktava8.com](https://pedido.oktava8.com) |
 | **Ecommerce con inventario** | Tiendas online con gestión de inventario completa para clientes en Bolivia y Chile | PHP · Laravel | [farmaciajohndelcastillo.com](https://farmaciajohndelcastillo.com) |
 | **Automatización WhatsApp + CRM** | Bot de WhatsApp integrado con Chatwoot vía n8n, en producción | n8n · Chatwoot | — |
 
