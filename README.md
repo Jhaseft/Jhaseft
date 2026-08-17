@@ -3,7 +3,6 @@
 
 <p align="center">
 Construyo productos completos, de la idea a producción: web, móvil, automatización e IA.<br/>
-Actualmente construyendo <a href="https://transfercash.click">Transfer Cash</a> 🚀
 </p>
 
 <p align="center">
@@ -13,7 +12,7 @@ Actualmente construyendo <a href="https://transfercash.click">Transfer Cash</a> 
 
 ---
 
-### 🧭 Sobre mí
+###  Sobre mí
 
 Estudiante de Ingeniería de Sistemas en la Universidad Mayor de San Simón, y desarrollador full stack freelance con más de un año construyendo productos reales en producción — no solo demos. Lidero equipos pequeños de hasta 4 desarrolladores usando Scrum y Jira, y me involucro en el proyecto de punta a punta: desde la arquitectura hasta el despliegue y el soporte diario.
 
@@ -25,7 +24,7 @@ Estudiante de Ingeniería de Sistemas en la Universidad Mayor de San Simón, y d
 
 ---
 
-### 🛠️ Stack
+###  Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
@@ -49,7 +48,7 @@ Estudiante de Ingeniería de Sistemas en la Universidad Mayor de San Simón, y d
 
 ---
 
-### 🚀 Proyectos destacados
+###  Proyectos destacados
 
 | Proyecto | Descripción | Stack | Link |
 |---|---|---|---|
@@ -61,16 +60,6 @@ Estudiante de Ingeniería de Sistemas en la Universidad Mayor de San Simón, y d
 
 📁 Portafolio completo con el detalle de cada proyecto (problema, decisiones técnicas y resultado): **[jhaseftsaat.dev](https://jhaseftsaat.dev)**
 
----
-
-### 📊 Actividad en GitHub
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jhaseft&show_icons=true&theme=dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jhaseft&layout=compact&theme=dark&hide_border=true" />
-</p>
-
----
 
 <p align="center">
 📫 <a href="mailto:jhasesaat@gmail.com">jhasesaat@gmail.com</a> &nbsp;|&nbsp; 🌐 <a href="https://jhaseftsaat.dev">jhaseftsaat.dev</a> &nbsp;|&nbsp; 📍 Cochabamba, Bolivia
