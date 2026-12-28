@@ -54,62 +54,123 @@ Desarrollador Full Stack y estudiante de Ingeniería de Sistemas en la Universid
 
 <table>
   <tr>
-    <td width="64" align="center"><img src="https://www.google.com/s2/favicons?domain=transfercash.click&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://transfercash.click"><img src="https://www.google.com/s2/favicons?domain=transfercash.click&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://transfercash.click">Transfer Cash</a></b> · Plataforma de cambio de divisas<br/>
-      Web y app móvil con más de 1.000 descargas en <a href="https://play.google.com/store/apps/details?id=com.transfercash.lima">Google Play</a>. Idempotencia con Redis para evitar operaciones duplicadas, colas con Supervisor, caché en dos niveles, rate limiting y despliegue automático con GitHub Actions.<br/>
-      <sub>Laravel · React · React Native · Redis · Docker</sub>
+      <h3><a href="https://transfercash.click">Transfer Cash</a></h3>
+      <i>Plataforma de cambio de divisas</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Web y app móvil con más de 1.000 descargas. Idempotencia con Redis para evitar operaciones duplicadas, colas con Supervisor, caché en dos niveles, rate limiting y despliegue automático.<br/><br/><a href="https://play.google.com/store/apps/details?id=com.transfercash.lima"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a> <a href="https://testflight.apple.com/join/SH86Y4U9"><img src="https://img.shields.io/badge/iOS_TestFlight-000000?style=for-the-badge&logo=apple&logoColor=white" /></a><br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" /><br/><br/>
+      <a href="https://transfercash.click"><img src="https://img.shields.io/badge/Visitar-transfercash.click-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=kyc.aroon.tech&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://kyc.aroon.tech"><img src="https://www.google.com/s2/favicons?domain=kyc.aroon.tech&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://kyc.aroon.tech">Verificación de identidad (KYC)</a></b> · API de comparación facial<br/>
-      Compara el rostro del documento con el del usuario y detecta que es una persona real (prueba de vida). Se ofrece como API para otros sistemas.<br/>
-      <sub>Python · OpenCV · FFmpeg · Laravel · Docker</sub>
+      <h3><a href="https://kyc.aroon.tech">Verificación de identidad (KYC)</a></h3>
+      <i>API de comparación facial y prueba de vida</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Compara el rostro del documento con el del usuario y detecta que es una persona real. Se ofrece como API para otros sistemas, entre ellos Transfer Cash.<br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" /> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /><br/><br/>
+      <a href="https://kyc.aroon.tech"><img src="https://img.shields.io/badge/Visitar-kyc.aroon.tech-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=entradas.oktava8.com&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://entradas.oktava8.com"><img src="https://www.google.com/s2/favicons?domain=entradas.oktava8.com&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://entradas.oktava8.com">Oktava · Venta de entradas</a></b><br/>
-      Pago y control de ingreso con QR. Las compras simultáneas pasan por una cola en Kafka y Redis garantiza que cada entrada se asigne a un solo comprador.<br/>
-      <sub>Kafka · Redis · Laravel</sub>
+      <h3><a href="https://entradas.oktava8.com">Oktava · Entradas</a></h3>
+      <i>Venta de entradas con QR</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Pago y control de ingreso con QR. Las compras simultáneas pasan por una cola en Kafka y Redis garantiza que cada entrada se asigne a un solo comprador.<br/><br/>
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /><br/><br/>
+      <a href="https://entradas.oktava8.com"><img src="https://img.shields.io/badge/Visitar-entradas.oktava8.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=sistema.oktava8.com&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://sistema.oktava8.com"><img src="https://www.google.com/s2/favicons?domain=sistema.oktava8.com&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://sistema.oktava8.com">Oktava · Pedidos y asistencia</a></b><br/>
-      App de pedidos y reparto en <a href="https://play.google.com/store/apps/details?id=com.oktava.app">Google Play</a> y <a href="https://apps.apple.com/us/app/oktava/id6797953764">App Store</a>, y <a href="https://horarios.oktava8.com">control de asistencia</a> integrado con relojes biométricos ZKTeco.<br/>
-      <sub>React Native · Laravel · NestJS · Next.js · ZKTeco SDK</sub>
+      <h3><a href="https://sistema.oktava8.com">Oktava · Pedidos</a></h3>
+      <i>App de pedidos y reparto</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      App para clientes en Android e iOS y sistema web para gestionar los pedidos del restaurante.<br/><br/><a href="https://play.google.com/store/apps/details?id=com.oktava.app"><img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a> <a href="https://apps.apple.com/us/app/oktava/id6797953764"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white" /></a><br/><br/>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /><br/><br/>
+      <a href="https://sistema.oktava8.com"><img src="https://img.shields.io/badge/Visitar-sistema.oktava8.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=med-ia.dihitec.com&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://horarios.oktava8.com"><img src="https://www.google.com/s2/favicons?domain=horarios.oktava8.com&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://med-ia.dihitec.com">Med-IA</a></b> · Tutor con IA para evaluar médicos internos<br/>
-      RAG sobre PostgreSQL con pgvector: la IA recupera solo los fragmentos relevantes de las historias clínicas, guía sin dar la respuesta y gasta menos tokens.<br/>
-      <sub>Next.js · RAG · PostgreSQL · pgvector</sub>
+      <h3><a href="https://horarios.oktava8.com">Oktava · Asistencia</a></h3>
+      <i>Control de personal con relojes biométricos</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Integración con el SDK de ZKTeco: cada marcación llega al sistema, que registra entradas y salidas exactas y genera los reportes de pago por empleado.<br/><br/>
+      <img src="https://img.shields.io/badge/ZKTeco_SDK-334155?style=flat-square" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /><br/><br/>
+      <a href="https://horarios.oktava8.com"><img src="https://img.shields.io/badge/Visitar-horarios.oktava8.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=chiliboy.dihitec.com&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://med-ia.dihitec.com"><img src="https://www.google.com/s2/favicons?domain=med-ia.dihitec.com&sz=128" width="56" /></a></td>
     <td>
-      <b><a href="https://chiliboy.dihitec.com">Chili Boy</a> · <a href="https://terraza-melchor.dihitec.com">Terraza Melchor</a></b> · Pedidos en línea para restaurantes<br/>
-      Pedidos con pago por QR dinámico, inventario y gestión de pedidos, más atención por WhatsApp con IA (n8n + Chatwoot + Redis).<br/>
-      <sub>Laravel · React · n8n · OpenAI · Chatwoot</sub>
+      <h3><a href="https://med-ia.dihitec.com">Med-IA</a></h3>
+      <i>Tutor con IA para evaluar médicos internos</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      RAG sobre PostgreSQL con pgvector: la IA recupera solo los fragmentos relevantes de las historias clínicas, guía sin dar la respuesta y gasta menos tokens.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" /><br/><br/>
+      <a href="https://med-ia.dihitec.com"><img src="https://img.shields.io/badge/Visitar-med--ia.dihitec.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><img src="https://www.google.com/s2/favicons?domain=farmaciajohndelcastillo.com&sz=64" width="40" /></td>
+    <td width="90" align="center"><a href="https://chiliboy.dihitec.com"><img src="https://www.google.com/s2/favicons?domain=chiliboy.dihitec.com&sz=128" width="56" /></a></td>
     <td>
-      <b>Sitios y tiendas</b><br/>
-      <a href="https://farmaciajohndelcastillo.com">Farmacia John del Castillo</a> ·
-      <a href="https://housemoneydc.com">House Money</a> ·
-      <a href="https://aquahealth.com.bo">AquaHealth</a> ·
-      <a href="https://obranova360.com">Obranova</a><br/>
-      <sub>Laravel · React · alojados en VPS propio con Docker y EasyPanel</sub>
+      <h3><a href="https://chiliboy.dihitec.com">Chili Boy</a></h3>
+      <i>Pedidos en línea para restaurante</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Pedidos con pago por QR dinámico en la misma página, inventario y gestión de pedidos, más atención por WhatsApp con IA.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/QR_din%C3%A1mico-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Chatwoot-1F93FF?style=flat-square&logo=chatwoot&logoColor=white" /><br/><br/>
+      <a href="https://chiliboy.dihitec.com"><img src="https://img.shields.io/badge/Visitar-chiliboy.dihitec.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><a href="https://terraza-melchor.dihitec.com"><img src="https://www.google.com/s2/favicons?domain=terraza-melchor.dihitec.com&sz=128" width="56" /></a></td>
+    <td>
+      <h3><a href="https://terraza-melchor.dihitec.com">Terraza Melchor</a></h3>
+      <i>Pedidos en línea para restaurante</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Pedidos con pago por QR dinámico, inventario y gestión de pedidos, conectado a la atención por WhatsApp con IA.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/QR_din%C3%A1mico-0f172a?style=flat-square" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> <img src="https://img.shields.io/badge/Chatwoot-1F93FF?style=flat-square&logo=chatwoot&logoColor=white" /><br/><br/>
+      <a href="https://terraza-melchor.dihitec.com"><img src="https://img.shields.io/badge/Visitar-terraza--melchor.dihitec.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><a href="https://farmaciajohndelcastillo.com"><img src="https://www.google.com/s2/favicons?domain=farmaciajohndelcastillo.com&sz=128" width="56" /></a></td>
+    <td>
+      <h3><a href="https://farmaciajohndelcastillo.com">Farmacia John del Castillo</a></h3>
+      <i>Tienda en línea con inventario</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Catálogo, carrito de compras y panel para que la farmacia administre productos y existencias.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/><br/>
+      <a href="https://farmaciajohndelcastillo.com"><img src="https://img.shields.io/badge/Visitar-farmaciajohndelcastillo.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><a href="https://housemoneydc.com"><img src="https://www.google.com/s2/favicons?domain=housemoneydc.com&sz=128" width="56" /></a></td>
+    <td>
+      <h3><a href="https://housemoneydc.com">House Money</a></h3>
+      <i>Casa de cambio</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Sitio para el cambio de soles y bolivianos, con calculadora y contacto directo por WhatsApp.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /><br/><br/>
+      <a href="https://housemoneydc.com"><img src="https://img.shields.io/badge/Visitar-housemoneydc.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><a href="https://aquahealth.com.bo"><img src="https://www.google.com/s2/favicons?domain=aquahealth.com.bo&sz=128" width="56" /></a></td>
+    <td>
+      <h3><a href="https://aquahealth.com.bo">AquaHealth</a></h3>
+      <i>Ingeniería para tratamiento de agua</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Sitio corporativo con panel de administración para gestionar su contenido.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /><br/><br/>
+      <a href="https://aquahealth.com.bo"><img src="https://img.shields.io/badge/Visitar-aquahealth.com.bo-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="90" align="center"><a href="https://obranova360.com"><img src="https://www.google.com/s2/favicons?domain=obranova360.com&sz=128" width="56" /></a></td>
+    <td>
+      <h3><a href="https://obranova360.com">Obranova</a></h3>
+      <i>Arquitectura, construcción y venta de lotes</i> &nbsp;<img src="https://img.shields.io/badge/En_producci%C3%B3n-22c55e?style=flat-square" /><br/><br/>
+      Sitio corporativo con panel de administración, alojado en mi propio servidor.<br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/EasyPanel-16a34a?style=flat-square" /><br/><br/>
+      <a href="https://obranova360.com"><img src="https://img.shields.io/badge/Visitar-obranova360.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
     </td>
   </tr>
 </table>
